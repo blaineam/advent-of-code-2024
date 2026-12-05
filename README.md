@@ -9,3 +9,6 @@ This is my first year actually trying to do the advent of code. I've known about
 [Advent of Code](https://adventofcode.com)
 
 [Christmas Tree Ascii Art](https://delightlylinux.wordpress.com/2021/12/23/a-simple-ascii-christmas-tree-in-bash/)
+
+# license
+The code here is released under the [GNU Affero General Public License v3.0](LICENSE). Puzzle text and inputs belong to Advent of Code and are not included.
